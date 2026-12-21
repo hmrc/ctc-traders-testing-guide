@@ -4,8 +4,6 @@ weight: 1
 description: Software developers, designers, product owners or business analysts. Verify the compatibility of your software with CTC Traders API and learn how to test your application in our sandbox environment.
 ---
 
-# Before you start
-
 Learn how to test the compatibility of your software with New Computerised Transit System.
 
 **Note**: Please restrict your testing to the test scenarios in this document. HMRC cannot support tests that are 
